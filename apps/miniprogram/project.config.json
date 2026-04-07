@@ -1,0 +1,25 @@
+{
+  "description": "AI 家装 · 微信小程序（原生 + TypeScript）",
+  "miniprogramRoot": "./",
+  "compileType": "miniprogram",
+  "appid": "wx0000000000000000",
+  "projectname": "ai-home-miniprogram",
+  "libVersion": "3.7.1",
+  "packOptions": {
+    "ignore": ["node_modules"]
+  },
+  "setting": {
+    "es6": true,
+    "enhance": true,
+    "postcss": true,
+    "minified": true,
+    "compileHotReLoad": true,
+    "useCompilerPlugins": ["typescript"],
+    "urlCheck": true
+  },
+  "editorSetting": {
+    "tabIndent": "insertSpaces",
+    "tabSize": 2
+  },
+  "condition": {}
+}

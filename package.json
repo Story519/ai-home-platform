@@ -1,0 +1,14 @@
+{
+  "name": "ai-home-platform",
+  "private": true,
+  "scripts": {
+    "dev:api": "pnpm --filter api start:dev",
+    "dev:admin": "pnpm --filter admin dev",
+    "build:api": "pnpm --filter api build",
+    "build:admin": "pnpm --filter admin build",
+    "build": "pnpm build:api && pnpm build:admin"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

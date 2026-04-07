@@ -1,0 +1,10 @@
+<view class="wrap">
+  <view class="title">AI 家装</view>
+  <view class="hint">原生小程序 + TypeScript 骨架已就绪。</view>
+  <view class="hint">请将 <text class="code">appid</text> 改为你的小程序 AppID。</view>
+  <view class="card">
+    <view class="label">健康检查</view>
+    <view class="body">{{healthText}}</view>
+    <button class="btn" type="primary" bindtap="onTapPing">请求 /api/v1/health</button>
+  </view>
+</view>
